@@ -128,7 +128,7 @@ Neilsen’s Heuristics</a> to the website, with a focus on the Collections secti
 
 <p> In addition to using Nielsen’s heuristics to evaluate the Collections section of the ASM website, we also conducted a user test. We tasked a volunteer user with the following two tasks:</p>
 
-<ol>
+<ol style="font-size: 18px; color: #610332;font-family: 'Lucida Sans';">
 <li>Find a sign in some way related to your hometown.</li>
 <li>Find out what you can do if you want to do more research on a sign that isn’t in the museum’s online collection.</li>
 </ol>
@@ -136,7 +136,7 @@ Neilsen’s Heuristics</a> to the website, with a focus on the Collections secti
 <p>Our observations are as follows:</p>
 <p>Task 1 Observations:</p>
 
-<ul>
+<ul style="font-size: 18px; color: #610332;font-family: 'Lucida Sans';">
 <li>Used rapid eye scanning to browse the various pages quickly and get a sense for how the website was laid out in the beginning</li>
 <li>Searched “Austin” in search bar after finding the online collection</li>
 <li>Found something that just said “Austin” but didn’t say anything specifically related to the city of Austin</li>
@@ -152,7 +152,7 @@ Neilsen’s Heuristics</a> to the website, with a focus on the Collections secti
 
 <p>Task 2 Observations:</p>
 
-<ul>
+<ul style="font-size: 18px; color: #610332;font-family: 'Lucida Sans';">
 <li>Found appointment button and the email to request more information very quickly once she browsed the Library page</li>
 <li>Found this information accidentally while completing task 1</li>
 <li>Seemed confident in her ability to get more information from the museum directly</li>
@@ -164,10 +164,8 @@ Neilsen’s Heuristics</a> to the website, with a focus on the Collections secti
 
 <table>
 <style>
-table, th, td {
-  border: 1px solid black;
-  border-collapse: collapse;
-}
+table, tr, th, td {
+  border: 3px solid #3b031c; font-size: 18px; font-family: 'Lucida Sans'; padding:10px; border-collapse:collapse; color: #610332;}
 </style>
     <tr>
         <th></th>
