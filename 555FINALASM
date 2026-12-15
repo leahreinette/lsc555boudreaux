@@ -5,7 +5,7 @@
 		<meta name="keywords" content="Sign Museum, information systems, usability, system analysis" />
 		<meta charset= "UTF-8" />
         <style>
-            html, body {background-color: #d6e0b9  !important; padding: 20px;}
+             html, body {background-color: #d6e0b9  !important; padding: 20px;}
             p {font-size: 18px; color: #610332;font-family: 'Lucida Sans';}   
             h1 {color: #3b031c; font-size: 90px; text-align: center; font-family: ‘fantasy’;}
             h2 {font-size: 40px; font-family:'Franklin Gothic Medium'; font-weight: bold;}
@@ -13,8 +13,7 @@
             h3 {font-size: 35px; font-family: 'Franklin Gothic’;}
             h3 {color: #610332;}
             h4 {font-size: 28px; font-family: 'Franklin Gothic Medium'; color:{color:rgb(90, 3, 77)}
-            table, th, tr, td {border: 3px solid #d6e0b9; font-size: 18px; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; color: #610332; background-color: beige; border-radius: 10px; border-collapse: collapse; padding: 8px;}
-          ul {font-size: 20px; color: #610332; font-family: 'Lucida Sans', Verdana, sans-serif;}
+            ul {font-size: 20px; color: #610332; font-family: 'Lucida Sans', Verdana, sans-serif;}
         
         </style>
     </head>
