@@ -265,7 +265,7 @@ table, th, td {
         <p>It is clear that the search function on the Collections page leaves much to be desired. The search results are not consistent and seem to often be unrelated to the term that was input, the icons often do not load, the image descriptions are vague, and the organization of the results that do pop up seem fairly haphazard. Here, you see examples of some of the pages our test user found when trying to search for a sign related to Austin, Texas. Note the images that are missing and the sparse metadata provided for each result.</p>
 
 <img src="AustinResults.png" alt="Search results populated after searching ‘Austin’ with many missing photos." width="90%" height="90%">
-<img src="Images/AustinSignLimitedMetadata.jpg" alt="The information page for an Austin sign that provides very limited metadata." width="90%" height="90%">
+<img src="AustinSignLimitedMetadata.jpg" alt="The information page for an Austin sign that provides very limited metadata." width="90%" height="90%">
 
 <p>Below, we will give some specific recommendations for ways in which ASM  could improve their site in order to better fulfill user needs and improve the overall user experience.</p>
 
