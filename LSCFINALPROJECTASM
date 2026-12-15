@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang=”en”>
+	<head>
+		<title>Final Project</title>
+		<meta name="keywords" content="Sign Museum, information systems, usability, system analysis" />
+		<meta charset= "UTF-8" />
+        <style>
+            html, body {background-color: #d6e0b9  !important; padding: 20px;}
+            p {font-size: 18px; color: #610332;font-family: 'Lucida Sans';}   
+            h1 {color: #3b031c; font-size: 90px; text-align: center; font-family: ‘fantasy’;}
+            h2 {font-size: 40px; font-family:'Franklin Gothic Medium'; font-weight: bold;}
+            h2 {color: #033a09; text-align: center;}
+            h3 {font-size: 35px; font-family: 'Franklin Gothic’;}
+            h3 {color: #610332;}
+            h4 {font-size: 28px; font-family: 'Franklin Gothic Medium'; color:{color:rgb(90, 3, 77)}
+            table, th, tr, td {border: 3px solid #d6e0b9; font-size: 18px; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; color: #610332; background-color: beige; border-radius: 10px; border-collapse: collapse; padding: 8px;}
+          ul {font-size: 20px; color: #610332; font-family: 'Lucida Sans', Verdana, sans-serif;}
+        
+        </style>
+    </head>
+
+<body style="border-style: double; border-width: 10px;">
+
+<p> Mary Pugh, Aidan Morse, Megan Levan, Leah Boudreaux, Ella Spandorf<br>
+LSC 555: Information Systems<br>
+Final Project<br>
+Dr. Oh<br>
+December 15, 2026</p>
+
+<a style="font-size:20px; color: #3b031c;display: flex; justify-content: center; align-items: center;" href="https://www.americansignmuseum.org/collection/">American Sign Museum</a>
+
+<section style="padding: 20px;"></section>
+
+<section style="border-style: solid; border-radius: 25px; border-width: 10px; border-color: #033a09;background-color:#FCFDFD; ">
+    
+    <h1>American Sign Museum</h1>
+    
+</section>
+
+<img src="https://www.americansignmuseum.org/wp-content/uploads/2024/07/ASM_Logomark_RGB_White.svg" alt="American Sign Museum Logo ASM" style="height: 100; width: 50%; padding: 20px; display: block; margin-left: auto; margin-right: auto;">
+
+<section style="border-style: solid; border-radius: 25px; border-width: 10px; border-color: #033a09;background-color:#FCFDFD; padding: 20px;">
+    
+    <h2>Introduction</h2>
+
+    <h3>The American Sign Museum</h3>
+     <p>The American Sign Museum, located in Cincinnati, Ohio is dedicated to preserving and celebrating the history of signage in America. In the collection, there are more than 40,000 objects, which include historic signs, photographs, artworks, and other materials that help document the changes and evolutions of the sign industry. Through exhibits, other educational resources, and its collections, the museum has opportunities for patrons to explore the significance of signs in American Society.</p>
+
+        <p>Digital information systems are valuable tools for organizing collections within information institutions. They provide patrons access to the collection and they are important in order to preserve and document historical materials. The American Sign Museum has a website and online collection that they use to share materials with the public. The purpose of this project is to examine and evaluate the American Sign Museum’s website and online collection and determine whether it is an effective tool to share its mission and collection with the public. We will use concepts from systems analysis, Neilson’s Usability Heuristics, and Human-Computer Interaction (HCI) to assess the usability, organization, accessibility, and overall effectiveness of their information systems. We will identify potential areas where improvements could be made in order to better serve users and support the museum's mission. Based on the findings, we will propose recommendations that could improve the museum's information systems and enhance the usability of the website for patrons. </p>
+
+    <h3>Background and Context</h3>
+        <p>The museum’s mission is to celebrate the rich history of American Signage through Preservation and education. They recognize signs as more than advertisements or business identifiers; the museum advocates that they are historical artifacts that reflect changes in American commerce, technology, design, and culture. Signs are more than just advertisements or directions, they reflect the history, identity, and culture of the place where they exist. They can also become landmarks, nostalgic reminders and recognizable symbols of entire communities. This is the idea behind the American Sign Museum.</p>
+<p>The American Sign Museum relies on digital platforms to communicate with visitors and provide information about its collection. These resources are very important for making historical materials discoverable to a wider audience, including their online collection portal, which is located under “Browse the Collection Portal”; it provides public access to digitized materials from the museum's collection.</p>
+	<p>The museum can serve several potential audiences including members of the general public, researchers, students, and people interested in the sign industry. The content of their collection portal has digitized historical materials that document the development of American signage. The online collection and information system supports the museum’s larger mission of preservation and education by making its collection accessible beyond just the physical museum. This means overall the website needs to serve users with different backgrounds, interests, and with different levels of familiarity with the subject.</p>
+        
+</section>
+
+<section style="padding: 20px;"></section>
+
+<section style="border-style: solid; border-radius: 25px; border-width: 10px; border-color: #033a09;background-color:#FCFDFD; padding: 20px;">
+    
+    <h2>Part 1: Description</h2>
+        <h3>Overview of Website </h3>
+<p>The American Sign Museum (ASM) website, similar to many museum and library websites, serves to both orient potential in-person patrons and to allow online users to access the collections. Similar to many library websites, it has a “Visit” section on its top bar, with information on hours, policies, and directions. Because the bulk of the museum’s revenue comes from tickets, the Visit section also has a link to purchase tickets ($20 for adults, $15 for seniors, $10 for students and youth 13-18, free for youth under 13) via a Blackbaud link. </p>
+
+<p>The ASM website also has “Events” and “Support” top bar-level sections. Events include public programming (such as holiday programming or weekly neon demonstrations), and information on venue rental (looking at ASM’s tax forms, you can see that they earn a fair amount of income from venue rentals). The “Support” section is similar to “Donate” sections on many library and museum websites.</p>
+
+<p>A unique section is the “Neonworks” section–Neonworks is a sign shop located within the sign museum where customers can order custom-made signs or have neon signs repaired. The shop has a window that enables museum patrons to watch neon bending in process during shop hours.</p>
+
+<h3>The Focus of Our Analysis</h3>
+<p>The area we’re going to be focusing on is the “Explore” section. The Explore section includes an “About Us” section detailing the history of the museum, a “Roto-Sphere” section dedicated to raising funds to restore a specific type of titular sign, a “Library” section for an appointment-only research library, and the “Browse the Collection” section, which will be a focus of this paper.</p>
+
+<p>The “Browse the Collections” (hereafter “Collections”) is the online portal to the digitized collections of the museum. The introductory section states that the museum’s permanent collection contains more than 4,000 objects. A surprisingly high number of these objects are available through the online portal. This is over 50% of the collection, which is comparatively quite high.</p>
+
+<p>When viewing the source code for the Collections section, it appears to be a complex WordPress build-out. The online collection does not appear to be managed using an industry tool such as ArchivesSpace. The Collections section has thumbnails that can be followed to subsections such as “Signs,” “Brochures,” or “Tools,” but these sections do not appear to be in most-likely-to-be-utilized order – for example, “Misc” with only 48 items is higher on the page than “Signs”–likely the most sought-after sub-category with 852 items. One subcollection item, “All Entries,” is a broken thumbnail. </p>
+
+<p>There are no search instructions for conducting a search, just a singular search box. In orienting ourselves to the system, we tried several searches, including for the word “fries,” which brought up two fried chicken signs, one sign of an adorable neon animated penguin which has “fries” mentioned in the object description (it was from a car hop in Indiana that served fries), and three broken thumbnails.</p>
+
+<p>However, a search using “+fries” and “+indiana” yields no results, with only the suggestion “try using different keywords” as a result.  Trying “fries” and “Indiana” without plus signs also yields no results. Trying the full phrase “fries and indiana” without quotes also unearths no results, making our adorable penguin hard to locate.</p>
+
+<p>Just entering “Indiana” as one might if one was trying to find a sign from their hypothetical Indiana childhood also doesn’t bring the same penguin up, making the reliability of the search function of greater concern.</p>
+
+</section>
+
+<section style="padding: 20px;"></section>
+
+<section style="border-style: solid; border-radius: 25px; border-width: 10px; border-color: #033a09;background-color:#FCFDFD; padding: 20px;">
+    
+    <h2>Part 2: Evaluation–Nielsen’s Heuristics</h2>
+
+<h3>Accessibility </h3>
+<p>In this class, we were struck by the W3C content that emphasized that everyone has a better user experience with improved accessibility design. When we ran the design through <a href=“https://wave.webaim.org/”>WAVE (Web Accessibility Evaluation Tool) </a> we discovered many error types that we had learned about in class including: missing alt attributes and HTML choices that don’t support accessibility (such as excessive use of unordered lists). There were also many “low contrast” errors–we had noted that the interior shots of the museum are dark–presumably so that the neon of the signs can shine- and that the overall dark theme was mimicked in the website design, but we hadn’t thought about the accessibility implications of that design choice. </p>
+
+<h3>Application of Neilsen’s Heuristics</h3>
+
+<p>We decided to apply <a href=”https://www.nngroup.com/articles/ten-usability-heuristics/”>
+Neilsen’s Heuristics</a> to the website, with a focus on the Collections section. </p>
+
+<h4>Visibility of System Status </h4>
+<p>The most famous System Status indicator, the progress button, wasn’t viewed as the website consistently responded quickly. We also got timely “try using keywords” responses to unsuccessful searches. But the broken links we kept running into did raise concerns about communication around the system's state.</p>
+
+<h4>Match Between System and Real World</h4>
+<p>The website as a whole looks very similar to other museum websites–it is what you’d expect, with a familiar layout. However, the Collections section did not follow the predictable order of listing the most popular collections first (ex. Listing the small “Miscellaneous” collection before the substantive “Signs” collection.”</p>
+
+<h4>User Control and Freedom</h4>
+<p>The Collections section did have a great, prominent “Go back” button that popped up above search results. </p>
+
+<h4>Consistency and Standards</h4>
+<p>On the website as a whole, ASM’s web design exhibited consistency–it looks like other museum websites, with familiar top-level architecture. However, the Collections section did not align with other museums, increasing the user’s cognitive load. Directions on how to search would have been extremely helpful.</p>
+<h4>Error Prevention</h4>
+<p>Again, as laid out in the “fries” example, the lack of search box instruction led to errors in searching (our inability to combine the terms “fries” and “Indiana” to reproduce finding a sign from Indiana that came up just searching for “fries.” ) No suggestions beyond “try using different keywords” were offered.</p>
+
+<h4>Recognition Rather Than Recall</h4>
+<p>For the website as a whole, the user would recognize the overall design–the interface is familiar. However, the search box does not behave in a predictable manner.  </p>
+
+<h4>Flexibility and Efficiency of Use </h4>
+<p>The website does not appear to be tailored towards users of different familiarity levels. Unlike a library, which may offer a robust search function that could be used differently by novice users or advanced researchers, the search function and the website as a whole don’t appear to have any shortcuts or accelerators for frequent users.</p>
+
+<h4>Aesthetic and Minimalist Design</h4>
+<p>Signs strive to be aesthetically pleasing, and so does this website. The overall color scheme aligns well with pictures of the museum itself, enforcing a strong brand identity. However, as mentioned, this may come at a cost to accessibility. The website is not visually cluttered–it is focused on the essentials.</p>
+
+<h4>Help users recognize, diagnose and recover from errors.</h4>
+<p>The broken image links we repeatedly encountered were not accompanied by error messages, leaving us to wonder if it was a problem with our internet connection or a website problem (we concluded it was a website problem after encountering the same issues on both laptops and mobiles and from different locations on repeated dates).</p>
+
+<h4>Help and documentation</h4>
+<p>The website as a whole does not provide either proactive or reactive help beyond the aforementioned “try using different keywords” suggestions for unsuccessful collection searches.</p>
+
+ <h2>Part 2: Evaluation–Mini Usability Test</h2>
+
+<p> In addition to using Nielsen’s heuristics to evaluate the Collections section of the ASM website, we also conducted a user test. We tasked a volunteer user with the following two tasks:</p>
+
+<ol>
+<li>Find a sign in some way related to your hometown.</li>
+<li>Find out what you can do if you want to do more research on a sign that isn’t in the museum’s online collection.</li>
+</ol>
+
+<p>Our observations are as follows:</p>
+<p>Task 1 Observations:</p>
+
+<ul>
+<li>Used rapid eye scanning to browse the various pages quickly and get a sense for how the website was laid out in the beginning</li>
+<li>Searched “Austin” in search bar after finding the online collection</li>
+<li>Found something that just said “Austin” but didn’t say anything specifically related to the city of Austin</li>
+<li>She mentioned that the description was too vague to know if the Austin sign had anything to do with her hometown</li>
+<li>Tried looking at various pages of the website to see if there was something more than just the Collections page</li>
+<li>Was momentarily confused by roto-sphere page</li>
+<li>Noticed the signs in the online collection were arranged alphabetically</li>
+<li>Looked among the “As” and didn’t find any additional results that mentioned Austin</li>
+<li>Decided to expand search to Texas to see if she could find more relevant results</li>
+<li>Found some Texas signs, but none specifically related to Austin</li>
+<li>Decided that they must not have any Austin-specific signs in their online collection</li>
+</ul>
+
+<p>Task 2 Observations:</p>
+
+<ul>
+<li>Found appointment button and the email to request more information very quickly once she browsed the Library page</li>
+<li>Found this information accidentally while completing task 1</li>
+<li>Seemed confident in her ability to get more information from the museum directly</li>
+<li>This task seemed much easier for her than the first one and took much less time</li>
+</ul>
+
+<p>The user’s evaluations of the system are as follows:</p>
+<p>Please indicate your level of agreement with the following statements:</p>
+
+<table>
+    <tr>
+        <th></th>
+        <th>Strongly disagree</th>
+        <th>Disagree</th>
+        <th>Neither disagree nor agree</th>
+        <th>Agree</th>
+        <th>Strongly agree</th>
+    </tr>
+    <tr>
+        <td>The way the information was presented is consistent within the system and with other websites.</td>
+        <td></td>
+        <td></td>
+        <td>X</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>The system prevented me from making mistakes and helped me easily recover from mistakes.</td>
+        <td></td>
+        <td>X</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>The system provided informative feedback to help ensure that I understood what just happened.</td>
+        <td></td>
+        <td>X</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+     <tr>
+        <td>The system was efficient for me to use.</td>
+        <td></td>
+        <td></td>
+        <td>X</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>The system provides attractive content that immediately invited me to use and explore the collection.</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td>X</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>I was able to quickly learn how the system works and start using it.</td>
+        <td></td>
+        <td>X</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>I quickly found interesting material by using the system.</td>
+        <td></td>
+        <td>X</td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+        <tr>
+        <td>The system was engaging and enjoyable to use.</td>
+        <td></td>
+        <td></td>
+        <td>  X  </td>
+        <td></td>
+        <td></td>
+    </tr>
+</table>
+
+
+<p>Please comment on something you liked about the system:</p>
+<p>I liked the graphics, coloring, and menu options presented in the system to organize information. I thought the website did a good job of presenting information that was relevant to visiting the museum and related events.</p>
+
+<p>Please comment on something you didn’t like about the system:</p>
+<p>The description of the sign I found in the collection was vague. I want to know more about the location, history, and importance to the collection. The search did not bring up the results I thought were relevant. I found one sign that may be related to my hometown, but the other results seem unrelated. When searching the entire collection, the alphabetical method of organizing the contents did not seem like the best method of doing so. Being able to search through filters would help enhance the desired outcomes.</p>
+
+<p>Please use this space for any additional comments about the system:</p>
+<p>It looks like this website needs to work on cleaning up and polishing elements of its website. Some graphics were missing or didn’t load and the descriptor text associated with the missing images detracted from the overall presentation of the page. I also left feeling unclear whether all the signs in the collection are physically found in the museum itself.</p>
+
+</section>
+
+<section style="padding: 20px;"></section>
+
+<section style="border-style: solid; border-radius: 25px; border-width: 10px; border-color: #033a09;background-color:#FCFDFD; padding: 20px;">
+    
+<h2>Part 3: Critical Analysis</h2>
+        <p>It is clear that the search function on the Collections page leaves much to be desired. The search results are not consistent and seem to often be unrelated to the term that was input, the icons often do not load, the image descriptions are vague, and the organization of the results that do pop up seem fairly haphazard. Here, you see examples of some of the pages our test user found when trying to search for a sign related to Austin, Texas. Note the images that are missing and the sparse metadata provided for each result.</p>
+
+<img src=“AustinResults” alt=“Search results populated after searching ‘Austin’ with many missing photos.”>
+<img src=“AustinSignLimitedMetadata” alt=“The information page for an Austin sign that provides very limited metadata.”>
+
+<p>Below, we will give some specific recommendations for ways in which ASM  could improve their site in order to better fulfill user needs and improve the overall user experience.</p>
+
+<h3>Recommendations</h3>
+<ul style="font-size: 18px; color: #610332;font-family: 'Lucida Sans';">
+	<li style="padding: 15px;">For the “Search” function</li>
+		<li style="margin-left: 40px">Give users directions on/indicate how to search</li>
+		<li style="margin-left: 40px">Add search box suggestions to prevent and fix search input errors</li>
+		<li style="margin-left: 40px">Fix search function to act more predictably (add relevant metadata to collection entries)</li>
+		<li style="margin-left: 40px">Provide search shortcuts for frequent users to reduce user mental load</li>
+		<li style="margin-left: 40px">Add search filtering system to help users find relevant results</li>
+		 <li style="margin-left: 40px">Provide more proactive and reactive help and tips when search input is unsuccessful</li>
+
+<li style="padding: 15px;">For collection organization</li>
+		<li style="margin-left: 40px">Change the order of the Collections pages to make the most popular collections come first chronologically  (i.e., list the “Signs” collection first)</li>
+		<li style="margin-left: 40px">Fix or add missing collection images or delete alt text for missing images to reduce visual clutter</li>
+		<li style="margin-left: 40px">Add relevant collection information to collection entries</li>
+		<li style="margin-left: 40px">Add a clear indicator to each collection entry as to whether it is on display in the museum, and where in the museum it can be found if it is</li>
+		<li style="margin-left: 40px">Provide more detailed descriptions and added context for images displayed in entries</li>
+
+<li style="padding: 15px;">For the system in general</li>
+		<li style="margin-left: 40px">Fix or delete broken links</li>
+		<li style="margin-left: 40px">Consider redesigning collections system using ArchiveSpace for more intuitive system management</li>
+		<li style="margin-left: 40px">Add error response system to help users recognize, diagnose, and recover from their errors</li>
+		<li style="margin-left: 40px">Edit color story used within the system to increase visual contrast for users with visual impairments</li>
+		<li style="margin-left: 40px">Add option for users to disable animated features within the system</li>
+
+	</ul>
+</section>
+
+<section style="padding: 20px;"></section>
+
+<section style="border-style: solid; border-radius: 25px; border-width: 10px; border-color: #033a09;background-color:#FCFDFD; padding: 20px;">
+    
+<h2>Images</h2>
+
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/e81kwHt"  ><a href="//imgur.com/a/e81kwHt">American Sign Museum Collections</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
+</section>
+
+<section style="padding: 20px;"></section>
+
+<section style="border-style: solid; border-radius: 25px; border-width: 10px; border-color: #033a09;background-color:#FCFDFD; padding: 20px;">
+
+<h2>Conclusion</h2>
+<p> The American Sign Museum is unique and undoubtedly a great place to visit in person. However, our application of lessons learned in LSC 255/555 led us to conclude its mission to preserve and promote the contributions of American signage is not being fulfilled to its full online potential. </p>
+<p>Our application of Nielsen’s Heuristics and our mini-usability test drove home the need for the museum to switch from a Wordpress buildout to a museum or archives specific tool such as <a href=https://www.resourcespace.com/>ResourceSpace</a> or <a href=https://archivesspace.org/>ArchivesSpace</a> to support the level of search functionality needed and our application of WAVE laid bare some of the site’s accessibility concerns.</p>
+<p>Above you’ll find specific recommendations for overhauling the search, collection organization and overall system many of which could be made even if budgetary constraints prevented an immediate switch to a new search tool.  These no or low cost fixes include:</p>
+<ul>
+<li>Directions on searching</li>
+<li>Changing the order of the Collections pages</li>
+<li>Fixing missing collection images and broken links</li>
+<li>Editing colors for greater accessibility</li>
+</ul>
+<p>Additional changes could be made to the Collections metadata at no or low cost to increase functionality without a new build out.  However, we believe overall the organization would benefit from a more sophisticated system to manage the digital collection. 
+
+
+        </p>
+
+</section>
+
+</body>
+</html>
+
